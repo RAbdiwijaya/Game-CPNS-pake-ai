@@ -1,0 +1,16 @@
+/node_modules
+/.composer-cache
+/public/build
+/public/hot
+/vendor
+.env
+.env.*
+!.env.example
+.phpunit.result.cache
+/.phpunit.cache
+/storage/*.key
+/storage/logs/*.log
+/.idea
+/.vscode
+/node_modules/
+/bootstrap/cache/*.php
